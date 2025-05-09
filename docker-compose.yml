@@ -17,6 +17,7 @@ services:
       - ./01:/var/www/html
   db:
     image: mysql:5.7
+    platform: linux/amd64
     container_name: wordpress-curriculum_mysql
     ports:
       - "1234:3306"
